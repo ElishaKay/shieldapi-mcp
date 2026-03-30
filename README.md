@@ -28,6 +28,10 @@ npx shieldapi-mcp
 **With wallet?** Unlimited calls via x402 USDC micropayments on Base.
 
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/alberthild-shieldapi-mcp).
+
 ## Pricing
 
 | Tier | Access | Limit |
